@@ -1,0 +1,30 @@
+# # Core RAG Components
+# chromadb>=0.5.0
+# sentence-transformers>=3.4.0
+# langchain-ollama>=0.1.0
+# langchain-community>=0.3.0
+# langchain-core>=0.3.0
+
+# # Document Parsing
+# PyPDF2>=3.0.0
+# python-docx>=1.1.0
+
+# # Data Processing
+# pandas>=2.0.0
+# openpyxl>=3.1.0
+
+# # Optional: Better performance
+# torch>=2.0.0
+
+# # Optional: Progress bars
+# tqdm>=4.66.0
+
+chromadb
+sentence-transformers
+langchain-ollama
+langchain-community
+langchain-core
+PyPDF2
+python-docx
+pandas
+openpyxl
